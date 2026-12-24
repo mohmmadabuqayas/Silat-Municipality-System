@@ -6,60 +6,80 @@
 
 ## Project Description
 
-An educational municipal portal designed to improve
-communication between citizens and municipality
-employees in Silat Al-Dhahr, Jenin, Palestine.
+An educational municipal portal for Silat Al-Dhahr,
+Jenin, Palestine, designed to improve communication
+between citizens and municipality employees.
 
-## Development Team
+## Repository Maintainer
 
-| Student Name | Assigned Responsibility |
-|---|---|
-| Mohammed Abuqayas | Admin Dashboard and Database |
-| Laith Nazzal | Electronic Services |
-| Nawa Hammad | Complaints Management |
-| Zeena Abubaker | Citizen Accounts |
+Mohammed Abuqayas
 
 ## Implemented Features
 
-- Complaint submission system.
-- Employee login.
-- Admin dashboard.
+- Citizen complaint submission.
+- Complaint image attachments.
+- Employee login system.
+- Administration dashboard.
 - Complaint status management.
 - MySQL database integration.
 - Interactive municipality map.
-- Responsive design.
+- Responsive user interface.
 - Light and dark modes.
 - Municipality contact information.
 
-## Technologies
+## Future Development
 
-- HTML
-- CSS
+- Citizen accounts.
+- Electronic municipal services.
+- Online payments.
+- Appointment booking.
+- Building license requests.
+- Notifications system.
+
+## Technologies Used
+
+- HTML5
+- CSS3
 - JavaScript
 - PHP
 - MySQL
+- Leaflet
+- OpenStreetMap
 - WampServer
 - GitHub
 
 ## Installation
 
-See INSTALL.md for installation instructions.
+See [INSTALL.md](INSTALL.md) for installation instructions.
+
+## Database
+
+The database structure is available in database.sql.
+
+The administrator account can be created using
+create-admin.php from the command line.
 
 ## Project Status
 
-Complaint management system is functional.
-Additional municipal services are under development.
+Educational prototype with complaint management
+features implemented.
+
+Additional services are under development.
+Final integration and security testing are required.
 
 ## Original Project and Credits
 
-Adapted from:
+Adapted from the original project:
+
 https://github.com/Akthamturk/portal
 
-The adaptation includes updated design, municipality
-identity, map, contact information and admin dashboard.
+The adaptation includes municipality branding,
+interface updates, contact information, map
+configuration and administration improvements.
 
 AI-assisted development was used.
 
 ## Disclaimer
 
-This is an unofficial educational student project.
+This is an unofficial educational student project
+and is not an official municipality website.
